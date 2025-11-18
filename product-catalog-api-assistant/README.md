@@ -60,7 +60,7 @@ product-catalog-api-assistant/
 ## Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <>
    cd product-catalog-api-assistant
    ```
 2. Install dependencies:
@@ -77,7 +77,6 @@ product-catalog-api-assistant/
    Visit `http://localhost:3000` in your browser.
 
 ## GitHub Repository Link
-Replace this line with your repository URL after you create the repo.
-
+https://github.com/mohammadmuneem3-debug/product_muneem.git
 ## Author
 Your Name Here
